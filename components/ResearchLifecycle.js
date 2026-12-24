@@ -50,7 +50,7 @@ export default function ResearchLifecycle() {
           {stages.map(([icon, label], i) => (
             <div className="lifecycle-item" role="listitem" key={label}>
               <div className="lifecycle-node"><Icon type={icon} /></div>
-              {i < stages.length - 1 && <span className="connector" aria-hidden="true">→</span>}
+              {i < stages.length - 2 && <span className="connector" aria-hidden="true">→</span>}
               <strong>{label}</strong>
             </div>
           ))}

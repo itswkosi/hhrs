@@ -72,7 +72,7 @@ function Results({ answers, onBack }) {
       <section className="result-section"><h3>Suggested Next Steps</h3><ol>{result.nextSteps.map((step) => <li key={step}>{step}</li>)}</ol></section>
       <div className="results-actions">
         <button type="button" className="button button-burgundy" onClick={handleDownload} disabled={downloading}>{downloading ? 'Preparing Your Summary…' : 'Download My Research Needs Summary'}</button>
-        <Link href="/about#contact" className="button button-outline">Schedule a Discovery Call</Link>
+        <Link href="/contact#contact" className="button button-outline">Schedule a Discovery Call</Link>
       </div>
       {downloadError && <p className="assessment-error" role="alert">{downloadError}</p>}
       <p className="assessment-privacy">Your assessment results are generated without requiring personal contact information. Sharing your results with HHRS is optional.</p>
@@ -84,7 +84,7 @@ function Results({ answers, onBack }) {
         <h3>Ready to Take the Next Step?</h3>
         <p>Your research needs are unique. Let&apos;s discuss how HHRS can provide the expertise and support needed to move your project forward.</p>
         <p>During your discovery consultation, we&apos;ll explore your priorities, clarify your requirements, and identify a practical approach tailored to your goals.</p>
-        <Link href="/about#contact" className="button button-burgundy">Book a Discovery Call <span aria-hidden="true">→</span></Link>
+        <Link href="/contact#contact" className="button button-burgundy">Book a Discovery Call <span aria-hidden="true">→</span></Link>
         <p className="assessment-hint">You may choose to share your Research Needs Summary before the consultation to help guide our discussion.</p>
       </section>
     </div>

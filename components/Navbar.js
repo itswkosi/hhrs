@@ -34,7 +34,7 @@ export default function Navbar() {
               {label}
             </Link>
           ))}
-          <Link href="/about#contact" className="button button-burgundy nav-call" onClick={() => setOpen(false)}>Book a Call</Link>
+          <Link href="/contact#contact" className="button button-burgundy nav-call" onClick={() => setOpen(false)}>Book a Call</Link>
         </div>
       </nav>
     </header>

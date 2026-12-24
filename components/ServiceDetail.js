@@ -36,14 +36,14 @@ const services = [
   },
   {
     id: 'outcome-evaluation', number: '07', title: 'Outcome Measurement & Evaluation', subheading: 'Measuring What Matters',
-    intro: 'Healthcare organizations and programs are increasingly expected to demonstrate impact, monitor performance, and make evidence-informed decisions. We help organizations identify meaningful outcomes, select appropriate measures, develop data collection systems, and evaluate the effectiveness of programs, services, and initiatives.',
+    intro: 'Healthcare organizations, clinics, and individuals are increasingly expected to demonstrate impact, monitor performance, and make evidence-informed decisions. We help organizations, clinics, and individuals identify meaningful outcomes, select appropriate measures, develop data collection systems, and evaluate the effectiveness of programs, services, and initiatives.',
     services: ['Outcome framework development', 'Outcome measure selection', 'KPI development', 'Data collection planning', 'Performance monitoring', 'Program evaluation', 'Reporting dashboards', 'Evaluation reporting'],
     goal: 'To help organizations better understand their impact, demonstrate outcomes, and make informed decisions that strengthen programs, services, and healthcare delivery.', visual: 'outcomes'
   },
   {
     id: 'learning-health', number: '08', title: 'Learning Health Systems & Evaluation (Impact)', subheading: 'Using Data and Evidence to Drive Continuous Improvement',
-    lead: 'For organizations seeking to use clinical data and evidence to drive continuous improvement.',
-    intro: 'Healthcare organizations increasingly collect data that can support learning, evaluation, and improvement. We help organizations use their data strategically to generate actionable insights and strengthen routine decision-making.',
+    lead: 'For organizations, clinics, and individuals seeking to use clinical data and evidence to drive continuous improvement.',
+    intro: 'Healthcare organizations, clinics, and individuals increasingly collect data that can support learning, evaluation, and improvement. We help organizations, clinics, and individuals use their data strategically to generate actionable insights and strengthen routine decision-making.',
     services: ['Data-to-Impact Assessments', 'Outcome measurement and performance monitoring framworks', 'Program Evaluation support', 'KPI development support', 'Research readiness assessments', 'Learning health system development'],
     goal: 'Build organizational capacity for evidence-informed improvement.', visual: 'learning'
   },

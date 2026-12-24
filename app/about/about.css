@@ -2,9 +2,10 @@
 .about-hero-grid{display:grid;grid-template-columns:52% 48%;align-items:stretch}
 .about-hero-copy{padding:64px 58px 66px 0;align-self:center}
 .about-hero-copy h1{font-size:clamp(42px,4.2vw,56px);line-height:1.13;letter-spacing:-.035em;margin:0 0 20px}
-.about-hero-copy .about-hero-subtitle{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;font-size:21px;line-height:1.45;color:var(--navy);margin:0}
+.about-hero-copy .about-hero-subtitle{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;font-size:23px;line-height:1.45;color:var(--navy);margin:0}
 .about-gold-rule{width:78px;height:2px;background:var(--gold);margin:22px 0}
-.about-hero-copy>p:not(.eyebrow):not(.about-hero-subtitle){font-size:15px;line-height:1.75;margin:0 0 15px}
+.about-hero-copy>p:not(.eyebrow):not(.about-hero-subtitle){font-size:17px;line-height:1.75;margin:0 0 15px}
+.about-hero-copy .button{font-size:16px}
 .about-hero-copy .button{margin-top:12px}
 .about-hero-visual{position:relative;min-height:570px;overflow:hidden}
 .about-hero-visual img,.about-approach-visual img,.about-partner-visual img{object-fit:cover}
@@ -13,23 +14,23 @@
 .about-approach-grid,.about-partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
 .about-approach-visual,.about-partner-visual{position:relative;min-height:370px;border-radius:8px;overflow:hidden}
 .about-approach-copy{border-left:2px solid var(--primary);padding-left:40px}
-.about-approach h2,.about-partner h2,.about-commitment h2{font-size:38px;line-height:1.2;margin:0 0 22px}
-.about-approach-copy p,.about-partner-copy>p:not(.about-benefits-intro),.about-commitment-copy>p:not(.about-closing){font-size:15px;line-height:1.8;margin:0 0 16px}
+.about-approach h2,.about-partner h2,.about-commitment h2{font-size:42px;line-height:1.2;margin:0 0 22px}
+.about-approach-copy p,.about-partner-copy>p:not(.about-benefits-intro),.about-commitment-copy>p:not(.about-closing){font-size:17px;line-height:1.8;margin:0 0 16px}
 .about-approach-copy p:last-child,.about-partner-copy>p:last-child{margin-bottom:0}
 .about-partner{padding:76px 0;background:#f7faf9}
 .about-partner-grid{grid-template-columns:1.2fr 1fr;gap:60px}
 .about-partner-visual{min-height:440px}
-.about-benefits-intro{font-weight:700;color:var(--navy);margin:0 0 20px}
+.about-benefits-intro{font-size:17px;font-weight:700;color:var(--navy);margin:0 0 20px}
 .about-benefits{display:grid;grid-template-columns:1fr 1fr;gap:15px 20px;list-style:none;padding:0;margin:0 0 26px}
-.about-benefits li{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.45;color:var(--navy)}
+.about-benefits li{display:flex;align-items:flex-start;gap:10px;font-size:16px;line-height:1.5;color:var(--navy)}
 .about-benefits li span{flex:0 0 20px;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:var(--teal);color:white;font-size:12px;font-weight:700}
 .about-commitment{padding:76px 0 0}
 .about-commitment-panel{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:45px;padding:48px 56px;background:var(--soft);border-radius:16px;overflow:hidden}
-.about-commitment-copy .about-closing{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;color:var(--navy);font-size:16px;line-height:1.6;margin:22px 0 0}
+.about-commitment-copy .about-closing{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;color:var(--navy);font-size:18px;line-height:1.6;margin:22px 0 0}
 .about-commitment-art{border-left:2px solid var(--primary);min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-left:30px}
 .about-commitment-art svg{width:100px;height:116px;stroke:var(--teal);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
-.about-commitment-art p{font-family:'Libre Baskerville',Georgia,serif;color:var(--navy);font-size:16px;margin:20px 0 0;white-space:nowrap}
+.about-commitment-art p{font-family:'Libre Baskerville',Georgia,serif;color:var(--navy);font-size:18px;margin:20px 0 0;white-space:nowrap}
 .about-commitment-art p span{color:var(--gold)}
 @media(max-width:1050px){.about-hero-copy{padding-right:36px}.about-hero-copy h1{font-size:44px}.about-approach-grid,.about-partner-grid{gap:36px}.about-approach-copy{padding-left:28px}.about-commitment-panel{padding:42px}}
-@media(max-width:760px){.about-hero-grid,.about-approach-grid,.about-partner-grid{grid-template-columns:1fr}.about-hero-copy{padding:48px 0 38px}.about-hero-copy h1{font-size:40px}.about-hero-copy .about-hero-subtitle{font-size:19px}.about-hero-visual{min-height:320px}.about-approach,.about-partner{padding:58px 0}.about-approach-grid,.about-partner-grid{gap:32px}.about-approach-visual,.about-partner-visual{min-height:300px}.about-approach-copy{padding-left:22px}.about-approach h2,.about-partner h2,.about-commitment h2{font-size:32px}.about-partner-visual{order:-1}.about-commitment{padding-top:58px}.about-commitment-panel{grid-template-columns:1fr;gap:28px;padding:32px 26px}.about-commitment-art{border-left:0;border-top:1px solid var(--primary);min-height:0;padding:26px 0 0}.about-commitment-art svg{width:76px;height:90px}.about-contact{align-items:flex-start;flex-direction:column;padding:45px 0 54px}}
-@media(max-width:480px){.about-hero-copy h1{font-size:35px}.about-hero-copy .button{width:100%;text-align:center}.about-hero-visual{min-height:260px}.about-approach-visual,.about-partner-visual{min-height:240px}.about-benefits{grid-template-columns:1fr;gap:12px}.about-contact h2{font-size:24px}.about-contact .button{width:100%}.about-commitment-art p{font-size:14px}}
+@media(max-width:760px){.about-hero-grid,.about-approach-grid,.about-partner-grid{grid-template-columns:1fr}.about-hero-copy{padding:48px 0 38px}.about-hero-copy h1{font-size:42px}.about-hero-copy .about-hero-subtitle{font-size:21px}.about-hero-visual{min-height:320px}.about-approach,.about-partner{padding:58px 0}.about-approach-grid,.about-partner-grid{gap:32px}.about-approach-visual,.about-partner-visual{min-height:300px}.about-approach-copy{padding-left:22px}.about-approach h2,.about-partner h2,.about-commitment h2{font-size:36px}.about-partner-visual{order:-1}.about-commitment{padding-top:58px}.about-commitment-panel{grid-template-columns:1fr;gap:28px;padding:32px 26px}.about-commitment-art{border-left:0;border-top:1px solid var(--primary);min-height:0;padding:26px 0 0}.about-commitment-art svg{width:76px;height:90px}.about-contact{align-items:flex-start;flex-direction:column;padding:45px 0 54px}}
+@media(max-width:480px){.about-hero-copy h1{font-size:38px}.about-hero-copy .button{width:100%;text-align:center}.about-hero-visual{min-height:260px}.about-approach-visual,.about-partner-visual{min-height:240px}.about-benefits{grid-template-columns:1fr;gap:12px}.about-contact h2{font-size:24px}.about-contact .button{width:100%}.about-commitment-art p{font-size:16px}}

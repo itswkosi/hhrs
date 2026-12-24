@@ -2,9 +2,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import './contact-section.css';
 
-export default function Footer() {
+export function ContactSection() {
   return (
-    <>
     <section className="site-contact-section" id="contact" aria-labelledby="contact-heading">
       <div className="container site-contact">
         <div>
@@ -24,6 +23,13 @@ export default function Footer() {
         </div>
       </div>
     </section>
+  );
+}
+
+export default function Footer({ showContact = true }) {
+  return (
+    <>
+    {showContact && <ContactSection />}
     <footer className="footer">
       <div className="container footer-grid">
         <Link href="/" className="footer-brand" aria-label="HHRS home"><Image src="/logo/hhrslogo.jpeg" alt="Hephzibah Health Research Solutions" width={160} height={77} /></Link>

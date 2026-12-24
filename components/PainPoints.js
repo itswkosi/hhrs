@@ -18,7 +18,7 @@ export default function PainPoints() {
         </div>
         <aside className="callout">
           <div className="bulb" aria-hidden="true">☼</div>
-          <div><h3>Your research shouldn’t stall due to lack of a research team.</h3><div className="pain-actions"><Link href="/research-needs-navigator">Not sure what services you need, complete the Research Needs Assessment Tool</Link><Link href="/about#contact">Book a Discovery Call</Link><span>Download Capability Statement <small>(coming soon)</small></span></div></div>
+          <div><h3>Your research shouldn’t stall due to lack of a research team.</h3><div className="pain-actions"><Link href="/research-needs-navigator">Not sure what services you need, complete the Research Needs Assessment Tool</Link><Link href="/contact#contact">Book a Discovery Call</Link></div></div>
         </aside>
       </div>
     </section>

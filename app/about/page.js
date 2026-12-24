@@ -4,8 +4,8 @@ import Footer from '../../components/Footer';
 import './about.css';
 
 export const metadata = {
-  title: 'About & Contact | Hephzibah Health Research Solutions',
-  description: 'Learn about our approach to research support and contact Hephzibah Health Research Solutions.',
+  title: 'About | Hephzibah Health Research Solutions',
+  description: 'Learn about the approach to research support at Hephzibah Health Research Solutions.',
 };
 
 const benefits = [
@@ -31,7 +31,7 @@ function AboutHero() {
           <a href="#approach" className="button button-burgundy">Learn More About Our Approach <span aria-hidden="true">→</span></a>
         </div>
         <div className="about-hero-visual">
-          <Image src="/images/digital-research.jpg" alt="Laptop displaying a data analytics dashboard" fill priority sizes="(max-width: 760px) 100vw, 48vw" />
+          <Image src="/images/about-hero" alt="Research team collaborating in a clinical setting" fill priority sizes="(max-width: 760px) 100vw, 48vw" />
         </div>
       </div>
     </section>
@@ -111,7 +111,7 @@ export default function AboutPage() {
         <AboutWhyPartner />
         <OurCommitment />
       </main>
-      <Footer />
+      <Footer showContact={false} />
     </>
   );
 }

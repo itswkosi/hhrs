@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-export const DISCOVERY_CALL_HREF = '/about#contact';
+export const DISCOVERY_CALL_HREF = '/contact#contact';
 
 export default function ServiceCTA() {
   return (
@@ -14,8 +14,8 @@ export default function ServiceCTA() {
       </section>
       <section className="closing-cta" aria-labelledby="closing-title">
         <div className="container closing-panel">
-          <div><p className="eyebrow">Start a conversation</p><h2 id="closing-title">Not Sure Which Service You Need or Where to Start?</h2><p>Whether you have a research idea, an active study, existing data, or a completed project that needs dissemination, we can help identify the level of support that best fits your needs.</p></div>
-          <div className="closing-action"><Link href={DISCOVERY_CALL_HREF} className="button button-burgundy">Book a Discovery Call</Link><p>Let&apos;s discuss your project and explore how Hephzibah Health Research Solutions can help move your research from concept to impact.</p></div>
+          <div><p className="eyebrow">Start a conversation</p><h2 id="closing-title">Ready to Have a Conversation or Take the Next Step?</h2><p>Let&apos;s discuss your project and explore how Hephzibah Health Research Solutions can help move your research from concept to impact.</p></div>
+          <div className="closing-action"><Link href={DISCOVERY_CALL_HREF} className="button button-burgundy">Book a Discovery Call</Link></div>
         </div>
       </section>
     </>

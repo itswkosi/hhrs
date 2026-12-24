@@ -1,7 +1,8 @@
 .research-office{padding:70px 0;background:var(--warm)}
-.research-office-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.research-office-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:42px}
 .research-office-copy{border-left:2px solid var(--primary);padding-left:35px}
-.research-office-copy p{font-size:15px;line-height:1.75;margin:0 0 16px}
+.research-office-grid h2{font-size:clamp(38px,4vw,48px);line-height:1.18;max-width:440px}
+.research-office-copy p{font-size:17px;line-height:1.75;margin:0 0 16px}
 .research-office-copy p:last-child{margin-bottom:0}
 .engagement-section{padding:60px 0;background:var(--warm)}
 .engagement-section h2{margin-bottom:18px}
@@ -20,4 +21,5 @@
 .why-brand{margin-top:30px;border-left:2px solid var(--gold);padding-left:22px;line-height:1.7}
 .why-brand p:first-child{color:var(--navy);font-family:'Libre Baskerville',Georgia,serif;font-size:18px}
 .why-brand p:last-child{font-size:15px;margin-bottom:0}
+.why-provide-intro{margin:24px 0 0;font-weight:700;color:var(--navy)}
 @media(max-width:760px){.research-office{padding:50px 0}.research-office-grid{grid-template-columns:1fr;gap:10px}.research-office-copy{padding-left:22px}.engagement-section{padding:50px 0}.engagement-grid{grid-template-columns:1fr}}
