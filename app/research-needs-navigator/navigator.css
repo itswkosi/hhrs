@@ -1,0 +1,59 @@
+.navigator-page{background:var(--warm);padding:70px 0 80px}
+.navigator-container{max-width:1080px}
+.navigator-header{max-width:780px;margin-bottom:42px}
+.navigator-header h1{font-size:clamp(36px,4vw,48px);line-height:1.16;letter-spacing:-.025em;margin:0 0 20px}
+.navigator-header>p:not(.eyebrow){font-size:16px;line-height:1.75;margin:0 0 13px}
+.navigator-header .navigator-header-note{color:var(--teal);font-size:13px!important;font-weight:700;margin-top:20px!important}
+.assessment-layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:38px;align-items:start}
+.assessment-progress{padding:24px 0}
+.assessment-progress>p{font-size:13px;font-weight:800;color:var(--navy);margin:0 0 12px}
+.assessment-progress-bar{height:5px;border-radius:4px;background:#d7e4e2;overflow:hidden}
+.assessment-progress-bar span{height:100%;display:block;background:var(--teal);transition:width .2s ease}
+.assessment-progress ol{list-style:none;padding:0;margin:25px 0 0;display:grid;gap:20px}
+.assessment-progress li{display:flex;align-items:center;gap:10px;font-size:13px;color:#627181;line-height:1.4}
+.assessment-progress li span{display:grid;place-items:center;flex:0 0 26px;height:26px;border:1px solid #bdcecc;border-radius:50%;font-size:12px;font-weight:700}
+.assessment-progress li.current{color:var(--burgundy);font-weight:800}
+.assessment-progress li.current span{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
+.assessment-progress li.complete span{background:var(--teal);border-color:var(--teal);color:#fff}
+.assessment-card{min-width:0;background:#fff;border:1px solid #e4ebea;border-radius:12px;padding:42px;box-shadow:0 10px 32px rgba(20,43,73,.06)}
+.assessment-card h2{font-size:32px;margin:0 0 12px;line-height:1.25}
+.assessment-card h2:focus{outline:none}
+.assessment-instruction,.assessment-hint{color:#536579;font-size:13px;line-height:1.6;margin:0}
+.assessment-question{padding:0;margin:32px 0 0;border:0;min-width:0}
+.assessment-question legend{font-weight:700;font-size:16px;line-height:1.5;color:var(--navy);padding:0;margin-bottom:8px}
+.assessment-question .assessment-hint{margin-bottom:12px}
+.assessment-options{display:grid;gap:9px;margin-top:8px}
+.assessment-option{display:flex;gap:12px;align-items:flex-start;border:1px solid #dce5e4;border-radius:7px;padding:13px 15px;cursor:pointer;font-size:14px;line-height:1.5;transition:border-color .15s,background .15s}
+.assessment-option:hover,.assessment-option.is-selected{border-color:var(--teal);background:#f0f9f7}
+.assessment-option:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+.assessment-option input{accent-color:var(--teal);width:17px;height:17px;flex:0 0 17px;margin:2px 0 0}
+.assessment-actions,.results-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.assessment-actions .button,.results-actions .button{border-width:1.5px;border-style:solid;border-color:transparent;cursor:pointer;font-family:inherit}
+.assessment-actions .button-outline,.results-actions .button-outline{border-color:var(--burgundy)}
+.assessment-actions .button-burgundy{margin-left:auto}
+.assessment-error{padding:12px 14px;border-left:3px solid var(--burgundy);background:#fff1f4;color:var(--burgundy);font-size:14px;line-height:1.5;margin:20px 0 0}
+.navigator-privacy{max-width:740px;font-size:12px;line-height:1.7;color:#536579;margin:22px 0 0 auto}
+.assessment-results>p:not(.eyebrow):not(.assessment-privacy):not(.assessment-hint):not(.assessment-error){font-size:15px;line-height:1.7;margin:0 0 12px}
+.result-stage{margin-top:30px;padding:20px 24px;background:var(--soft);border-radius:8px}
+.assessment-results h3{font-size:20px;line-height:1.4;margin:0 0 10px}
+.assessment-results h4{font-family:'Libre Baskerville',Georgia,serif;color:var(--navy);font-size:16px;line-height:1.5;margin:0 0 10px}
+.result-stage p,.result-primary p:not(.eyebrow),.result-section p,.result-section li,.discovery-panel p:not(.eyebrow):not(.assessment-hint){font-size:14px;line-height:1.7;margin:0 0 10px}
+.result-stage p:last-child,.result-section p:last-child{margin-bottom:0}
+.result-primary{border-left:3px solid var(--gold);padding:3px 0 3px 22px;margin-top:32px}
+.result-primary .eyebrow{margin-bottom:9px}
+.assessment-text-link{display:inline-block;color:var(--burgundy);font-size:14px;font-weight:800;text-decoration:underline;text-underline-offset:3px;margin-top:5px}
+.result-section{margin-top:32px}
+.result-section ol{padding-left:20px;margin:0}
+.result-section li{padding-left:4px}
+.result-additional{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.result-additional article{border:1px solid #e2eae8;border-radius:8px;padding:20px}
+.results-actions .button:disabled{opacity:.65;cursor:wait;transform:none}
+.assessment-privacy{font-size:13px;line-height:1.7;color:#536579;margin:24px 0 8px}
+.assessment-results>.assessment-hint{margin-top:8px}
+.assessment-back-link{display:block;background:none;border:0;padding:0;margin-top:26px;font:700 14px 'Manrope',Arial,sans-serif;color:var(--burgundy);text-decoration:underline;cursor:pointer}
+.discovery-panel{background:var(--soft);border-radius:8px;margin-top:38px;padding:28px}
+.discovery-panel .button{margin:10px 0 14px}
+.navigator-page a:focus-visible,.navigator-page button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media(max-width:760px){.navigator-page{padding:48px 0 58px}.navigator-header{margin-bottom:28px}.assessment-layout{grid-template-columns:1fr;gap:18px}.assessment-progress{padding:0}.assessment-progress ol{display:flex;gap:8px;margin-top:14px}.assessment-progress li{font-size:0}.assessment-progress li.current{font-size:13px}.assessment-progress li span{font-size:12px}.assessment-card{padding:28px 24px}.assessment-card h2{font-size:28px}.navigator-privacy{margin-top:18px}}
+@media(max-width:480px){.navigator-header h1{font-size:34px}.assessment-card{padding:24px 18px}.assessment-actions,.results-actions{align-items:stretch;flex-direction:column}.assessment-actions .button,.results-actions .button{width:100%;text-align:center}.assessment-actions .button-burgundy{margin-left:0}.result-additional{grid-template-columns:1fr}.discovery-panel{padding:23px 20px}.discovery-panel .button{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){.assessment-progress-bar span{transition:none}}
