@@ -14,9 +14,6 @@
 .pain-actions{display:grid;gap:10px;font-size:13px;font-weight:700;line-height:1.5}
 .pain-actions a{color:var(--burgundy);text-decoration:underline;text-underline-offset:3px}
 .pain-actions small{font-weight:400}
-.lifecycle{display:flex;overflow-x:auto;padding:6px 4px 18px;scrollbar-width:thin}
-.lifecycle:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-.lifecycle-item{flex:1 0 145px}
 .services-supporting-copy{max-width:900px;margin:26px auto 0;text-align:center;font-size:14px;line-height:1.7}
 .why-brand{margin-top:30px;border-left:2px solid var(--gold);padding-left:22px;line-height:1.7}
 .why-brand p:first-child{color:var(--navy);font-family:'Libre Baskerville',Georgia,serif;font-size:18px}

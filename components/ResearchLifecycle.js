@@ -46,11 +46,11 @@ export default function ResearchLifecycle() {
     <section className="lifecycle-section">
       <div className="container">
         <h2>From Concept to Impact</h2>
-        <div className="lifecycle" role="list" aria-label="Research lifecycle" tabIndex={0}>
+        <div className="lifecycle" role="list" aria-label="Research lifecycle">
+          <div className="lifecycle-center" aria-hidden="true"><span>Research</span><strong>From concept<br />to impact</strong><span>and beyond</span></div>
           {stages.map(([icon, label], i) => (
-            <div className="lifecycle-item" role="listitem" key={label}>
+            <div className={`lifecycle-item lifecycle-item-${i + 1}`} role="listitem" key={label}>
               <div className="lifecycle-node"><Icon type={icon} /></div>
-              {i < stages.length - 2 && <span className="connector" aria-hidden="true">→</span>}
               <strong>{label}</strong>
             </div>
           ))}

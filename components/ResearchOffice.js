@@ -4,7 +4,7 @@ export function ResearchOffice() {
   return (
     <section className="research-office">
       <div className="container research-office-grid">
-        <div><p className="eyebrow">Research • Evidence • Impact</p><h2>Your Outsourced Research Office</h2></div>
+        <div><p className="eyebrow">Research • Evidence • Impact</p><h2>Your Embedded Research Office</h2></div>
         <div className="research-office-copy">
           <p>Many clinicians, clinics, healthcare organizations, and individuals recognize the value of research and have important questions they want answered. However, without dedicated research infrastructure and operational support, promising research projects often remain ideas rather than completed studies.</p>
           <p>This is where HHRS supports you.</p>
