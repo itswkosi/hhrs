@@ -14,7 +14,7 @@ export function ContactSection() {
         <div className="site-contact-details">
           <div>
             <span>Email</span>
-            <a href="mailto:info@hhrs.ca">info@hhrs.ca</a>
+            <a href="mailto:concierge@hephzibahhrs.ca">concierge@hephzibahhrs.ca</a>
           </div>
           <div>
             <span>LinkedIn</span>

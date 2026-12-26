@@ -42,7 +42,7 @@ function Results({ answers, onBack }) {
     `Suggested engagement approach: ${result.level}`,
     `Preferred timeline: ${getOptionLabel('timeline', answers.timeline)}`,
   ].join('\n');
-  const shareHref = `mailto:info@hhrs.ca?subject=${encodeURIComponent('My Research Needs Navigator results')}&body=${encodeURIComponent(shareBody)}`;
+  const shareHref = `mailto:concierge@hephzibahhrs.ca?subject=${encodeURIComponent('My Research Needs Navigator results')}&body=${encodeURIComponent(shareBody)}`;
 
   async function handleDownload() {
     setDownloadError('');
