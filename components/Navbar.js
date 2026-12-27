@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
+import { DISCOVERY_CALL_HREF } from '../lib/links';
 
 const links = [
   ['Home', '/'], ['Services', '/services'], ['About', '/about'],
@@ -34,7 +35,7 @@ export default function Navbar() {
               {label}
             </Link>
           ))}
-          <Link href="/contact#contact" className="button button-burgundy nav-call" onClick={() => setOpen(false)}>Book a Call</Link>
+          <Link href={DISCOVERY_CALL_HREF} className="button button-burgundy nav-call" onClick={() => setOpen(false)}>Book a Call</Link>
         </div>
       </nav>
     </header>

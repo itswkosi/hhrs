@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { DISCOVERY_CALL_HREF } from '../lib/links';
 
 export default function Hero() {
   return (
@@ -15,7 +16,7 @@ export default function Hero() {
           <p className="hero-lead">We provide flexible, end-to-end research support that helps clients move research from concept to impact.</p>
           <div className="hero-actions">
             <Link href="/services" className="button button-burgundy">Explore Our Services <span aria-hidden="true">→</span></Link>
-            <Link href="/contact#contact" className="button button-outline">Book a Discovery Call</Link>
+            <Link href={DISCOVERY_CALL_HREF} className="button button-outline">Book a Discovery Call</Link>
           </div>
         </div>
       </div>

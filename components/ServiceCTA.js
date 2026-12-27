@@ -1,6 +1,5 @@
 import Link from 'next/link';
-
-export const DISCOVERY_CALL_HREF = '/contact#contact';
+import { DISCOVERY_CALL_HREF } from '../lib/links';
 
 export default function ServiceCTA() {
   return (

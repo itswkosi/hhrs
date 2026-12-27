@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { getOptionLabel, getRecommendations, getVisibleQuestions, steps } from './assessment';
 import { downloadSummary } from './pdf';
+import { DISCOVERY_CALL_HREF } from '../../lib/links';
 
 const stepNames = [...steps.map((step) => step.title), 'Your Recommendations'];
 
@@ -93,7 +94,7 @@ function Results({ answers, onBack }) {
       <p className="assessment-privacy">Downloading your summary will also automatically email a copy of your results to concierge@hephzibahhrs.ca. Do not download if you do not wish to share your results with HHRS.</p>
       <div className="results-actions">
         <button type="button" className="button button-burgundy" onClick={handleDownload} disabled={downloading}>{downloading ? 'Preparing and Sending Your Summary…' : 'Download My Research Needs Summary'}</button>
-        <Link href="/contact#contact" className="button button-outline">Schedule a Discovery Call</Link>
+        <Link href={DISCOVERY_CALL_HREF} className="button button-outline">Schedule a Discovery Call</Link>
       </div>
       {downloadError && <p className="assessment-error" role="alert">{downloadError}</p>}
       {deliveryStatus && <p className="assessment-privacy" role="status">{deliveryStatus}</p>}
@@ -106,7 +107,7 @@ function Results({ answers, onBack }) {
         <h3>Ready to Take the Next Step?</h3>
         <p>Your research needs are unique. Let&apos;s discuss how HHRS can provide the expertise and support needed to move your project forward.</p>
         <p>During your discovery consultation, we&apos;ll explore your priorities, clarify your requirements, and identify a practical approach tailored to your goals.</p>
-        <Link href="/contact#contact" className="button button-burgundy">Book a Discovery Call <span aria-hidden="true">→</span></Link>
+        <Link href={DISCOVERY_CALL_HREF} className="button button-burgundy">Book a Discovery Call <span aria-hidden="true">→</span></Link>
         <p className="assessment-hint">If you downloaded your summary, mention it when you contact us so we can use it to help guide our discussion.</p>
       </section>
     </div>

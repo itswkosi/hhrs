@@ -24,7 +24,7 @@ export async function downloadSummary(answers, result) {
   pdf.setFont('helvetica', 'normal');
   pdf.setTextColor(20, 43, 73);
   pdf.setFontSize(9);
-  pdf.text('Your Outsourced Research Office', width - margin, y + 15, { align: 'right' });
+  pdf.text('Your Embedded Research Office', width - margin, y + 15, { align: 'right' });
   y = 49;
   pdf.setDrawColor(181, 138, 53);
   pdf.line(margin, y, width - margin, y);
@@ -50,7 +50,7 @@ export async function downloadSummary(answers, result) {
     y += lines.length * 5 + 6;
   }
 
-  section('1. Research needs overview', `${getOptionLabel('background', answers.background)}. Primary reason: ${getOptionLabel('reason', answers.reason)}. Objectives: ${answers.objectives.map((item) => getOptionLabel('objectives', item)).join('; ')}.`);
+  section('1. Research needs overview', `${getOptionLabel('background', answers.background)}.\nPrimary reason: ${getOptionLabel('reason', answers.reason)}.\nObjectives: ${answers.objectives.map((item) => getOptionLabel('objectives', item)).join('; ')}.`);
   section('2. Current project stage', result.stage);
   section('3. Identified support requirements', `${result.needs.join('; ')}. Main challenges: ${answers.challenges.map((item) => getOptionLabel('challenges', item)).join('; ')}.`);
   section('4. Primary recommended service', `${result.primary.title}. ${result.primary.description} ${result.relevance}`);

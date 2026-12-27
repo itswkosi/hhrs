@@ -9,7 +9,6 @@ export function ContactSection() {
         <div>
           <p className="eyebrow">Contact HHRS</p>
           <h2 id="contact-heading">Let&apos;s talk about your research project</h2>
-          <p>Contact us to discuss your research support needs or request a call.</p>
         </div>
         <div className="site-contact-details">
           <div>
@@ -18,7 +17,7 @@ export function ContactSection() {
           </div>
           <div>
             <span>LinkedIn</span>
-            <p>Profile link coming soon</p>
+            <a className="button button-burgundy linkedin-button" href="https://www.linkedin.com/company/h-healthresearch-s/about/">Visit our LinkedIn profile</a>
           </div>
         </div>
       </div>

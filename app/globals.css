@@ -19,7 +19,10 @@
 .footer nav{flex-wrap:wrap;justify-content:center}
 .service-card-image{display:block;position:relative;height:112px;margin:-24px -14px 17px;overflow:hidden;border-radius:7px 7px 0 0}
 .service-card-image img{object-fit:cover;transition:transform .25s ease}
+.service-card-infographic{background:#e2f5f8}
+.service-card-infographic img{object-fit:cover;object-position:center 55%}
 .service-card:hover .service-card-image img{transform:scale(1.04)}
+.service-card:hover .service-card-infographic img{transform:none}
 .service-card h3{font-size:14px}
 .service-card p{font-size:13px;line-height:1.5}
 .pain-grid h2{font-size:clamp(36px,3.4vw,42px)}
