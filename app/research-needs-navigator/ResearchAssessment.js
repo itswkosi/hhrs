@@ -29,6 +29,7 @@ function Question({ question, value, onChange }) {
 
 function Results({ answers, onBack }) {
   const [downloadError, setDownloadError] = useState('');
+  const [deliveryStatus, setDeliveryStatus] = useState('');
   const [downloading, setDownloading] = useState(false);
   const result = getRecommendations(answers);
   const shareBody = [
@@ -46,10 +47,29 @@ function Results({ answers, onBack }) {
 
   async function handleDownload() {
     setDownloadError('');
+    setDeliveryStatus('');
     setDownloading(true);
-    try { await downloadSummary(answers, result); }
-    catch { setDownloadError('The summary could not be downloaded. Please try again.'); }
-    finally { setDownloading(false); }
+    let pdf;
+    try {
+      pdf = await downloadSummary(answers, result);
+    } catch {
+      setDownloadError('The summary could not be downloaded. Please try again.');
+      setDownloading(false);
+      return;
+    }
+    try {
+      const response = await fetch('/api/research-summary', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/pdf' },
+        body: pdf,
+      });
+      if (!response.ok) throw new Error('Email submission failed');
+      setDeliveryStatus('Your summary was downloaded and submitted to HHRS for email delivery.');
+    } catch {
+      setDownloadError('Your summary was downloaded, but the copy could not be sent to HHRS. Please try again or email your downloaded PDF to concierge@hephzibahhrs.ca.');
+    } finally {
+      setDownloading(false);
+    }
   }
 
   return (
@@ -70,12 +90,14 @@ function Results({ answers, onBack }) {
       {result.additional.length > 0 && <section className="result-section"><h3>Additional Services to Consider</h3><div className="result-additional">{result.additional.map((service) => <article key={service.anchor}><h4>{service.title}</h4><p>{service.description}</p><Link href={`/services#${service.anchor}`} className="assessment-text-link">Explore this service <span aria-hidden="true">→</span></Link></article>)}</div></section>}
       <section className="result-section"><h3>Recommended Engagement Approach</h3><p><strong>{result.level}</strong></p><p>Your preference and selected areas of support can be discussed and refined with HHRS.</p></section>
       <section className="result-section"><h3>Suggested Next Steps</h3><ol>{result.nextSteps.map((step) => <li key={step}>{step}</li>)}</ol></section>
+      <p className="assessment-privacy">Downloading your summary will also automatically email a copy of your results to concierge@hephzibahhrs.ca. Do not download if you do not wish to share your results with HHRS.</p>
       <div className="results-actions">
-        <button type="button" className="button button-burgundy" onClick={handleDownload} disabled={downloading}>{downloading ? 'Preparing Your Summary…' : 'Download My Research Needs Summary'}</button>
+        <button type="button" className="button button-burgundy" onClick={handleDownload} disabled={downloading}>{downloading ? 'Preparing and Sending Your Summary…' : 'Download My Research Needs Summary'}</button>
         <Link href="/contact#contact" className="button button-outline">Schedule a Discovery Call</Link>
       </div>
       {downloadError && <p className="assessment-error" role="alert">{downloadError}</p>}
-      <p className="assessment-privacy">Your assessment results are generated without requiring personal contact information. Sharing your results with HHRS is optional.</p>
+      {deliveryStatus && <p className="assessment-privacy" role="status">{deliveryStatus}</p>}
+      <p className="assessment-privacy">No personal contact information is required. HHRS cannot respond to your summary unless you contact us separately.</p>
       <a href={shareHref} className="assessment-text-link">Share My Results With HHRS <span aria-hidden="true">→</span></a>
       <p className="assessment-hint">Opens an email draft containing your selected stage, support areas, recommendations, and timeline. Review it before sending.</p>
       <button type="button" className="assessment-back-link" onClick={onBack}>← Previous</button>
@@ -85,7 +107,7 @@ function Results({ answers, onBack }) {
         <p>Your research needs are unique. Let&apos;s discuss how HHRS can provide the expertise and support needed to move your project forward.</p>
         <p>During your discovery consultation, we&apos;ll explore your priorities, clarify your requirements, and identify a practical approach tailored to your goals.</p>
         <Link href="/contact#contact" className="button button-burgundy">Book a Discovery Call <span aria-hidden="true">→</span></Link>
-        <p className="assessment-hint">You may choose to share your Research Needs Summary before the consultation to help guide our discussion.</p>
+        <p className="assessment-hint">If you downloaded your summary, mention it when you contact us so we can use it to help guide our discussion.</p>
       </section>
     </div>
   );
@@ -160,7 +182,7 @@ export default function ResearchAssessment() {
             )}
           </div>
         </div>
-        <p className="navigator-privacy">Your answers stay in this browser and are not saved or sent to HHRS unless you choose to share them. Leaving or refreshing this page clears your assessment.</p>
+        <p className="navigator-privacy">Your answers stay in this browser until you download your summary or choose to share them. Downloading automatically emails a copy of the summary to HHRS. Leaving or refreshing this page clears your assessment.</p>
       </div>
     </div>
   );

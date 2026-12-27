@@ -57,7 +57,7 @@ export async function downloadSummary(answers, result) {
   section('5. Complementary services', result.additional.length ? result.additional.map((item) => `${item.title}: ${item.description}`).join('\n') : 'No additional service was identified from the selected answers.');
   section('6. Suggested engagement approach', `${result.level}. Preferred timeline: ${getOptionLabel('timeline', answers.timeline)}.`);
   section('7. Recommended next steps', result.nextSteps.map((step, index) => `${index + 1}. ${step}`).join('\n'));
-  section('8. Discovery consultation information', 'Request a discovery call by emailing concierge@hephzibahhrs.ca. You may choose to share this summary before the consultation. These recommendations are preliminary and can be discussed with HHRS.');
+  section('8. Discovery consultation information', 'Request a discovery call by emailing concierge@hephzibahhrs.ca. A copy of this summary is submitted to HHRS when you download it. These recommendations are preliminary and can be discussed with HHRS.');
   for (let page = 1; page <= pdf.getNumberOfPages(); page += 1) {
     pdf.setPage(page);
     pdf.setFont('helvetica', 'normal');
@@ -66,5 +66,7 @@ export async function downloadSummary(answers, result) {
     pdf.text('Hephzibah Health Research Solutions  |  concierge@hephzibahhrs.ca', margin, height - 10);
     pdf.text(`${page} / ${pdf.getNumberOfPages()}`, width - margin, height - 10, { align: 'right' });
   }
+  const blob = pdf.output('blob');
   pdf.save('HHRS-Research-Needs-Summary.pdf');
+  return blob;
 }
